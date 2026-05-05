@@ -1,0 +1,101 @@
+id_paciente,nombre,apellido,fecha_nacimiento,genero,presion_sistolica,presion_diastolica,peso_kg,estatura_cm,fecha_consulta,diagnostico
+1001,Juan,Perez,1985-05-12,M,120,80,75.5,170,2024-03-10,Hipertension
+1002,Maria,Gomez,1990-08-22,F,115,75,62.0,162,2024-03-11,Control Sano
+1003,Carlos,Ruiz,1978-01-30,M,140,90,88.2,175,2024-03-12,Diabetes Mellitus
+1004,Ana,Soto,2000-11-15,F,110,70,55.0,158,2024-03-12,Control Sano
+1001,Juan,Perez,1985-05-12,M,120,80,75.5,170,2024-03-10,Hipertension
+1005,Luis,Molina,1965-04-05,M,130,85,,168,2024-03-13,Asma
+1006,Elena,Toro,1995-12-20,F,900,60,60.5,165,2024-03-13,Control Sano
+1007,Pedro,Castro,2027-01-01,M,118,78,70.0,172,2024-03-14,Infeccion Respiratoria
+1008,Lucia,Diaz,1988-07-09,Femenino,122,82,68.0,160,2024-03-14,Control Sano
+1009,Diego,Reyes,1992-03-25,M,110,70,80.0,180,2026-12-25,Control Sano
+1010,Rosa,Lara,1950-10-10,F,150,95,72.0,155,2024-03-15,Hipertension
+1011,Jorge,Vidal,1982-06-14,M,125,85,95.0,182,2024-03-15,Obesidad
+1012,Marta,Peña,1975-09-02,F,118,78,58.0,160,2024-03-16,Control Sano
+1013,Raul,Sandoval,1999-02-28,M,135,88,110.0,178,2024-03-16,Diabetes Mellitus
+1014,Sofia,Henriquez,1984-12-12,F,112,72,64.0,163,2024-03-17,Control Sano
+1015,Victor,Farías,1991-04-30,M,128,84,82.0,175,2024-03-17,Hipertension
+1016,Carmen,Ortiz,1968-08-15,F,142,92,76.0,158,2024-03-18,Control Sano
+1017,Andres,Blanco,2005-05-20,M,115,75,69.0,174,2024-03-18,Control Sano
+1018,Paula,Jara,1993-01-10,F,120,80,54.0,162,2024-03-19,Control Sano
+1019,Mario,Bravo,1987-11-25,M,130,85,88.0,170,2024-03-19,Control Sano
+1020,Sonia,Guerra,1972-03-14,F,125,82,67.0,157,2024-03-20,Hipotiroidismo
+1021,Hugo,Flores,1980-07-22,M,118,78,74.0,173,2024-03-20,Control Sano
+1022,Beatriz,Salas,1998-05-05,F,110,70,59.0,164,2024-03-21,Control Sano
+1023,Marcos,Caceres,1960-12-01,M,145,95,92.0,168,2024-03-21,Hipertension
+1024,Alicia,Cordero,1989-09-18,F,115,75,63.0,159,2024-03-22,Control Sano
+1025,Oscar,Pino,1976-02-14,M,132,86,85.0,176,2024-03-22,Control Sano
+1026,Ines,Vera,1994-06-30,F,122,80,56.0,161,2024-03-23,Control Sano
+1027,Felipe,Matus,1983-10-12,M,128,84,77.0,172,2024-03-23,Control Sano
+1028,Gloria,Saez,1967-04-25,F,138,90,71.0,156,2024-03-24,Hipertension
+1029,Ivan,Sepulveda,2002-08-08,M,114,74,70.0,180,2024-03-24,Control Sano
+1030,Silvia,Rivas,1970-12-15,F,124,82,66.0,158,2024-03-25,Control Sano
+1031,Ramon,Vargas,1955-03-20,M,148,94,80.0,170,2024-03-25,Diabetes Mellitus
+1032,Clara,Munoz,1996-01-05,F,116,76,61.0,163,2024-03-26,Control Sano
+1033,Pablo,Figueroa,1981-11-11,M,130,85,89.0,177,2024-03-26,Control Sano
+1034,Julia,Navarro,1974-05-24,F,122,80,65.0,160,2024-03-27,Hipotiroidismo
+1035,Jose,Osorio,1986-09-09,M,126,82,78.0,171,2024-03-27,Control Sano
+1036,Teresa,Gallardo,1962-07-18,F,140,90,73.0,155,2024-03-28,Hipertension
+1037,Manuel,Campos,1990-02-28,M,118,78,84.0,179,2024-03-28,Control Sano
+1038,Isabel,Fuentes,1979-04-12,F,120,80,60.0,162,2024-03-29,Control Sano
+1039,Ricardo,Araya,1969-12-30,M,134,88,86.0,174,2024-03-29,Control Sano
+1040,Patricia,Donoso,1997-08-15,F,112,72,57.0,165,2024-03-30,Control Sano
+1041,Eduardo,Espinoza,1984-01-20,M,124,82,81.0,176,2024-03-30,Hipertension
+1042,Gabriela,Valdes,1971-06-05,F,128,84,68.0,159,2024-03-31,Control Sano
+1043,Fernando,Loyola,1958-11-22,M,142,92,79.0,170,2024-03-31,Control Sano
+1044,Ximena,Toledo,1993-04-10,F,118,78,62.0,164,2024-04-01,Control Sano
+1045,Humberto,Godoy,1982-09-14,M,122,80,87.0,173,2024-04-01,Diabetes Mellitus
+1046,Loreto,Palma,1977-03-25,F,126,82,66.0,161,2024-04-02,Control Sano
+1047,Sebastian,Velasquez,2001-07-07,M,114,74,72.0,181,2024-04-02,Control Sano
+1048,Monica,Cortes,1964-12-12,F,138,90,74.0,157,2024-04-03,Hipertension
+1049,Rodrigo,Miranda,1988-02-14,M,120,80,83.0,175,2024-04-03,Control Sano
+1050,Daniela,Barrios,1995-10-30,F,116,76,58.0,162,2024-04-04,Control Sano
+1051,Arturo,Pavez,1973-05-18,M,132,86,85.0,172,2024-04-04,Control Sano
+1052,Natalia,Gajardo,1985-08-02,F,124,82,64.0,160,2024-04-05,Hipotiroidismo
+1053,Cristian,Mendez,1966-01-20,M,140,90,90.0,177,2024-04-05,Hipertension
+1054,Adriana,Zamora,1992-04-15,F,110,70,55.0,163,2024-04-06,Control Sano
+1055,Gonzalo,Leiva,1978-09-30,M,128,84,88.0,174,2024-04-06,Control Sano
+1056,Francisca,Oyanedel,1981-02-12,F,122,80,69.0,158,2024-04-07,Control Sano
+1057,Patricio,Yanez,1959-06-25,M,146,94,81.0,171,2024-04-07,Diabetes Mellitus
+1058,Verónica,Salinas,1994-11-08,F,114,74,60.0,165,2024-04-08,Control Sano
+1059,Mauricio,Rojas,1975-12-15,M,130,85,92.0,178,2024-04-08,Control Sano
+1060,Luisa,Andrade,1968-03-20,F,134,88,67.0,156,2024-04-09,Hipertension
+1061,Esteban,Bernal,2003-05-05,M,112,72,71.0,182,2024-04-09,Control Sano
+1062,Alejandra,Cabrera,1987-08-11,F,120,80,63.0,161,2024-04-10,Control Sano
+1063,Fabián,Carrasco,1972-10-24,M,136,88,86.0,175,2024-04-10,Control Sano
+1064,Claudia,Daza,1991-01-09,F,118,78,59.0,164,2024-04-11,Control Sano
+1065,Guillermo,Estay,1963-04-18,M,144,92,94.0,170,2024-04-11,Hipertension
+1066,Rosa,Ferreira,1980-07-28,F,124,82,65.0,159,2024-04-12,Control Sano
+1067,Jaime,Garrido,1979-11-12,M,128,84,80.0,173,2024-04-12,Control Sano
+1068,Mireya,Ibarra,1996-02-15,F,110,70,57.0,162,2024-04-13,Control Sano
+1069,Lorenzo,Lagos,1957-09-30,M,150,96,82.0,169,2024-04-13,Diabetes Mellitus
+1070,Camila,Mancilla,1989-12-12,F,116,76,61.0,160,2024-04-14,Control Sano
+1071,Nelson,Opazo,1974-05-05,M,132,86,89.0,176,2024-04-14,Control Sano
+1072,Javiera,Pacheco,1998-08-20,F,112,72,56.0,166,2024-04-15,Control Sano
+1073,Orlando,Quinteros,1965-01-14,M,140,90,91.0,172,2024-04-15,Hipertension
+1074,Paola,Ramirez,1983-04-22,F,122,80,68.0,161,2024-04-16,Control Sano
+1075,Renato,Sanhueza,1976-10-10,M,130,85,84.0,174,2024-04-16,Control Sano
+1076,Tatiana,Uribe,1990-03-15,F,118,78,60.0,163,2024-04-17,Control Sano
+1077,Ulises,Valenzuela,1961-06-30,M,142,92,78.0,171,2024-04-17,Hipertension
+1078,Viviana,Zuniga,1985-09-18,F,120,80,62.0,158,2024-04-18,Control Sano
+1079,Waldo,Aguirre,1977-12-25,M,134,88,85.0,175,2024-04-18,Control Sano
+1080,Yolanda,Beltran,1993-02-14,F,114,74,59.0,164,2024-04-19,Control Sano
+1081,Zacarias,Concha,1956-05-05,M,148,94,93.0,170,2024-04-19,Diabetes Mellitus
+1082,Amalia,Duarte,1982-08-22,F,124,82,67.0,162,2024-04-20,Control Sano
+1083,Bernardo,Escobar,1971-11-11,M,132,86,87.0,177,2024-04-20,Control Sano
+1084,Cecilia,Faúndez,1995-04-10,F,116,76,58.0,160,2024-04-21,Control Sano
+1085,Domingo,Guzmán,1964-07-18,M,140,90,75.0,172,2024-04-21,Hipertension
+1086,Erika,Hernández,1988-10-30,F,118,78,64.0,161,2024-04-22,Control Sano
+1087,Fabiola,Ibáñez,1973-01-20,M,128,84,81.0,176,2024-04-22,Control Sano
+1088,Germán,Jerez,1997-03-25,F,112,72,55.0,165,2024-04-23,Control Sano
+1089,Helga,Kuntz,1960-06-12,M,146,94,89.0,169,2024-04-23,Diabetes Mellitus
+1090,Ismael,Lorca,1981-09-14,F,122,80,70.0,159,2024-04-24,Control Sano
+1091,Julieta,Mora,1978-12-05,M,130,85,82.0,173,2024-04-24,Control Sano
+1092,Karina,Naranjo,1994-04-15,F,114,74,61.0,164,2024-04-25,Control Sano
+1093,Leonel,Olivares,1967-07-02,M,142,92,86.0,171,2024-04-25,Hipertension
+1094,Miriam,Parra,1984-10-18,F,120,80,63.0,158,2024-04-26,Control Sano
+1095,Nicolas,Quintana,1975-01-30,M,134,88,88.0,178,2024-04-26,Control Sano
+1096,Olivia,Reyes,1999-05-12,F,110,70,57.0,163,2024-04-27,Control Sano
+1097,Pascual,Salazar,1959-08-25,M,148,94,80.0,170,2024-04-27,Diabetes Mellitus
+1098,Quena,Toro,1986-11-11,F,124,82,65.0,162,2024-04-28,Control Sano
+1099,Rogelio,Urrutia,1972-02-28,M,132,86,92.0,174,2024-04-28,Control Sano

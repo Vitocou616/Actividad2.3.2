@@ -1,0 +1,71 @@
+import pandas as pd
+import numpy as np
+from pathlib import Path
+from datetime import datetime
+import subprocess
+import os
+
+# 1. Cargar los datos
+df = pd.read_csv('/C:/Users/VI-Alumno/Downloads/Act_Pipe_2.3.2')
+
+# 2. Limpieza básica - eliminar nulos y duplicados
+df = df.dropna()
+df = df.drop_duplicates(subset=['id_paciente'], keep='first')
+
+# 3. Eliminar valores fuera de rango
+df = df[(df['presion_sistolica'] >= 70) & (df['presion_sistolica'] <= 200)]
+df = df[df['fecha_consulta'] <= pd.Timestamp.now()]
+
+# 4. Transformación de datos - estandarizar formatos
+df['fecha_consulta'] = pd.to_datetime(df['fecha_consulta'])
+df['genero'] = df['genero'].map({'Femenino': 'F', 'Masculino': 'M'})
+df['peso_kg'] = pd.to_numeric(df['peso_kg'], errors='coerce')
+df['altura_m'] = pd.to_numeric(df['altura_m'], errors='coerce')
+
+# 5. Crear columnas derivadas
+df['imc'] = df['peso_kg'] / (df['altura_m'] ** 2)
+df['edad'] = (datetime.now() - df['fecha_nacimiento']).dt.days // 365
+
+# 6. Asegurarse de que el directorio de salida exista
+output_dir = Path('/data/processed')
+output_dir.mkdir(parents=True, exist_ok=True)
+
+# 7. Guardar conjunto de datos limpio
+output_file = output_dir / 'cleaned_health_data.csv'
+df.to_csv(output_file, index=False)
+
+# 8. Crear README.md
+readme_content = """# Datos de Salud Limpiados
+
+## Cambios Aplicados
+- Eliminadas filas con valores nulos
+- Eliminados registros duplicados de pacientes (se mantuvo la primera ocurrencia)
+- Filtrados valores de presión arterial fuera de rango (70-200 mmHg)
+- Eliminadas fechas futuras
+- Se estandarizó la columna 'genero' al formato F/M
+- Se convirtió 'fecha_consulta' al formato datetime
+- Creada la columna 'imc' (cálculo del IMC)
+- Creada la columna 'edad' (edad en años)
+
+## Resumen del Conjunto de Datos
+- Total de registros: {0}
+- Rango de fechas: {1} a {2}
+""".format(len(df), df['fecha_consulta'].min(), df['fecha_consulta'].max())
+
+with open(output_dir / 'README.md', 'w') as f:
+    f.write(readme_content)
+
+# 9. Commit en Git
+os.chdir(output_dir.parent)
+subprocess.run(['git', 'add', '.'], check=True)
+subprocess.run(['git', 'commit', '-m', 'Pipeline de limpieza y transformación de datos'], check=True)
+
+print(f"✓ Conjunto de datos limpio guardado en {output_file}")
+print(f"✓ README creado")
+print(f"✓ Cambios comprometidos en Git")
+# 10. Push to remote repository on testing branch
+subprocess.run(['git', 'remote', 'add', 'origin', 'https://github.com/Vitocou616/Actividad2.3.2.git'], check=False)
+subprocess.run(['git', 'checkout', '-b', 'testing'], check=False)
+subprocess.run(['git', 'push', '-u', 'origin', 'testing'], check=True)
+
+print(f"Cambios enviados a rama 'testing' en GitHub")
